@@ -10,9 +10,9 @@ target release date: 2015-11-09
 * Support @WebServiceProvider in SOAP plugin
 * New UI for HTML documentation
 * Ability to generate HTML documentation at some location (in webapp of WAR)
-* HTML documentation updates together with model generation
+* HTML documentation updates together with model version
 * Swagger annotations support
-* Swagger model generation for REST services
+* Swagger model option for REST services
 * Embedded documentation - a javascript library that will render the model as interactive documentation
 * Document support of WS-specifications
 

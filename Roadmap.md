@@ -1,9 +1,9 @@
 # Roadmap
 ## Version 0.6.0
-target release date: 2015-09-14
+target release date: 2015-10-26
 
 ## Version 0.7.0
-target release date: 2015-11-09
+target release date: 2015-12-21
 
 ## Upcoming Prioritized Features
 
@@ -14,6 +14,7 @@ target release date: 2015-11-09
 * Swagger annotations support
 * Swagger model option for REST services
 * Embedded documentation - a javascript library that will render the model as interactive documentation
+* Hypermedia HATEOAS
 * Document support of WS-specifications
 
 ## Far Future Features

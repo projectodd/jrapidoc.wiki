@@ -7,7 +7,6 @@ target release date: 2015-12-21
 
 ## Upcoming Prioritized Features
 
-* Support @WebServiceProvider in SOAP plugin
 * New UI for HTML documentation
 * Ability to generate HTML documentation at some location (in webapp of WAR)
 * HTML documentation updates together with model version

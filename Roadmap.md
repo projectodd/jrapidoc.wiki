@@ -1,6 +1,4 @@
 # Roadmap
-## Version 0.6.0
-target release date: 2015-10-26
 
 ## Version 0.7.0
 target release date: 2015-12-21

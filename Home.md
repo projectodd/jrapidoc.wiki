@@ -14,3 +14,4 @@ Features:
 * Custom analysis and modification of API model.
 * Ability to document generic types, Map<K,V> results, etc.
 * Package filtering to include/exclude services.
+* WebServiceProvider support in SOAP web services
